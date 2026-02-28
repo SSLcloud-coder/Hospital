@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "x4tYYwv23Kx/kXJbnmQxM32XvaBbCUL8WU5fttNQzSQ=",
+  "Source": "MeraHospitalBackend",
+  "BasePath": "_content/MeraHospitalBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
